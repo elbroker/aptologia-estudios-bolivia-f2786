@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia (457 estudios abiertos de Aptología)
+# Estudios de vivienda: Bolivia (458 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-bolivia-f2786/
 
@@ -412,6 +412,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Santa Cruz de la Sierra (Bolivia) vs Zapopan (México): Zapopan (México) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/comparar-venta-santa-cruz-de-la-sierra-bo-vs-zapopan-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-santa-cruz-de-la-sierra-bo-vs-zapopan-mx> |
 | [Venta en Santa Cruz de la Sierra (Bolivia): Av. Virgen de Luján es el barrio más barato (US$ 65.000) y Urubó el más caro (US$ 430.000) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/barrios-mas-baratos-y-caros-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-santa-cruz-de-la-sierra-bolivia> |
 | [Venta en Santa Cruz de la Sierra (Bolivia): con ascensor el m² cuesta 3,9 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/prima-ascensor-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/prima-ascensor-venta-santa-cruz-de-la-sierra-bolivia> |
+| [Venta en Santa Cruz de la Sierra (Bolivia): con balcón el m² cuesta 2,5 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/prima-balcon-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/prima-balcon-venta-santa-cruz-de-la-sierra-bolivia> |
 | [Venta en Santa Cruz de la Sierra (Bolivia): con gimnasio el m² cuesta 16,5 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/prima-gimnasio-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/prima-gimnasio-venta-santa-cruz-de-la-sierra-bolivia> |
 | [Venta en Santa Cruz de la Sierra (Bolivia): con piscina el m² cuesta 4,8 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/prima-piscina-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/prima-piscina-venta-santa-cruz-de-la-sierra-bolivia> |
 | [Venta en Santa Cruz de la Sierra (Bolivia): con portería o vigilancia el m² cuesta 5,7 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/prima-porteria-venta-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/prima-porteria-venta-santa-cruz-de-la-sierra-bolivia> |

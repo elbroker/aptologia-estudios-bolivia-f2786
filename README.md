@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia (655 estudios abiertos de Aptología)
+# Estudios de vivienda: Bolivia (656 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-bolivia-f2786/
 
@@ -274,6 +274,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Solo el 2,8 % de los avisos de alquiler en Bolivia dice que acepta mascotas (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/mascotas-alquiler-bolivia.html) | <https://www.aptologia.com/estudios/mascotas-alquiler-bolivia> |
 | [Solo el 3,0 % de los avisos de alquiler en Santa Cruz de la Sierra (Bolivia) dice que acepta mascotas (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/mascotas-alquiler-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/mascotas-alquiler-santa-cruz-de-la-sierra-bolivia> |
 | [Solo el 3,5 % de los avisos de alquiler en Norte, Santa Cruz de la Sierra (Bolivia) dice que acepta mascotas (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/mascotas-alquiler-norte-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/mascotas-alquiler-norte-santa-cruz-de-la-sierra-bolivia> |
+| [Solo el 5,3 % de los avisos de alquiler en Equipetrol, Santa Cruz de la Sierra (Bolivia) dice que acepta mascotas (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/mascotas-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/mascotas-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia> |
 | [Venta de vivienda de 2 habitaciones en Achumani, La Paz (Bolivia): mediana US$ 117.000 para 105 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/precio-2-habitaciones-venta-achumani-la-paz-bolivia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-achumani-la-paz-bolivia> |
 | [Venta de vivienda de 2 habitaciones en Bolivia: mediana US$ 98.000 para 88 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/precio-2-habitaciones-venta-bolivia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-bolivia> |
 | [Venta de vivienda de 2 habitaciones en Centro, Santa Cruz de la Sierra (Bolivia): mediana US$ 95.000 para 96 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-bolivia-f2786/precio-2-habitaciones-venta-centro-santa-cruz-de-la-sierra-bolivia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-centro-santa-cruz-de-la-sierra-bolivia> |
